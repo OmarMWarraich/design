@@ -25,7 +25,7 @@ Figma cannot prove these behaviors by appearance alone. Document them beside the
 
 ## Verify Color and State
 
-Check text, icons, controls, and state indicators at the required contrast in every theme and mode. Do not communicate validation, selection, or status by color alone.
+Check text, icons, controls, and state indicators at the required contrast in every theme and mode. Do not communicate validation, selection, or status by color alone. Use enhanced checks or token-specific test sets for difficult combinations, and evaluate emerging contrast guidance such as APCA separately from the WCAG criteria the project is required to meet.
 
 Test disabled, hover, focus, active, selected, loading, and error states. Transparent or low-contrast boundaries may work visually only on one background.
 
@@ -33,11 +33,11 @@ Test disabled, hover, focus, active, selected, loading, and error states. Transp
 
 Run a production component using keyboard only. Confirm focus is visible, the order matches the task, controls are reachable, and dialogs manage and restore focus.
 
-Use a real screen reader in the supported platforms. Confirm the announced role, accessible name, state, description, grouping, and updates. Automation and static inspection can assist, but cannot replace these checks.
+Use a real screen reader in the supported platforms. Confirm the announced role, accessible name, state, description, grouping, and updates. Design meaningful alternative text and semantic headings, keep form labels persistent, and connect grouped feedback to its fields. Automation and static inspection can assist, but cannot replace these checks.
 
 ## Make the Practice Repeatable
 
-Add accessibility to design reviews, pull-request checks, acceptance criteria, and release testing. Keep examples of correct components and common failures in the system documentation.
+Add accessibility to tokens, typography, motion, component review, pull-request checks, acceptance criteria, and release testing rather than postponing it to a final audit. Keep examples of correct components and common failures in the system documentation. Train the team on supported keyboard, browser, device, and assistive-technology combinations.
 
 ## Development Note
 

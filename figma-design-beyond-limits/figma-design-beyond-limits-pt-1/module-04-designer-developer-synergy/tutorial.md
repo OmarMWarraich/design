@@ -11,6 +11,8 @@
 
 At the start of a feature, share the user goal, product constraint, success criteria, platform, and data source. Designers and developers can work faster when they are optimizing the same outcome.
 
+Use a project-based, quarterly, or branch-based file structure only when the team can still identify one reliable production reference. Give the file standard pages for cover and project context, documentation, components, active exploration, and archive material. Keep experimental work from masquerading as approved behavior.
+
 Record the component-level contract:
 
 - expected inputs and default values;
@@ -24,11 +26,11 @@ Record the component-level contract:
 
 Name frames, components, variants, properties, and variables consistently with the production vocabulary. Group related behavior and add concise annotations where inspection cannot express the intent.
 
-Dev Mode can expose measurements, assets, and code-oriented suggestions. Generated values still need to be mapped to the application's actual framework, tokens, and APIs.
+Dev Mode can expose measurements, exact tokens, assets, component properties, comparisons, and code-oriented suggestions. A **Ready for Dev** view or equivalent status should reduce noise, while a playground or Code Connect mapping can clarify how an approved component is used in code. These features still need to be mapped to the application's actual framework, tokens, and APIs.
 
 ## Close the Communication Loop
 
-Use a short implementation review while the first screen is being built, not after the entire feature is complete. Compare the design and implementation at:
+Use a short implementation review while the first screen is being built, not after the entire feature is complete. Keep conversations in searchable, owned threads with explicit acknowledgements and deadlines. A product, design, and engineering trio can resolve trade-offs early rather than passing decisions through successive handoffs. Compare the design and implementation at:
 
 1. base or empty state;
 2. populated and long-content states;

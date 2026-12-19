@@ -19,4 +19,4 @@ Embed accessibility in components and team practice through contrast, keyboard s
 
 - [Build accessibility into the system](tutorial.md)
 
-Lesson titles and order were verified from public course metadata. Authenticated reading bodies and the overview transcript were unavailable, so the notes include additional implementation guidance. Accessibility standards and assistive technologies should be checked against current requirements. The module assignment is excluded.
+Browser MCP was used to review the overview transcript and all seven rendered readings. The notes are original syntheses with additional implementation guidance. Accessibility standards and assistive technologies should be checked against current requirements. The module assignment is excluded.

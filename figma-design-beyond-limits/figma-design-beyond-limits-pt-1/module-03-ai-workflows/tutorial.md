@@ -28,13 +28,15 @@ Discard a result that looks polished but violates an important constraint. The m
 
 ## Integrate into a Repeatable Workflow
 
-Use AI for bounded steps such as first-pass copy variations, repetitive layer cleanup, image-background preparation, or summary generation. Keep a human review point after each consequential generation step.
+Use AI for bounded steps such as layer renaming, asset search, realistic-content replacement, first-draft copy, translation, image-background preparation, image editing, or prototype generation. Features such as Replace Content or First Draft can save setup time, but their limitations remain part of the review; generated interactions and edited media do not become correct merely because they are usable.
 
-For team use, document approved tools, permitted input, prompt patterns, review responsibility, and retention rules. This makes the process auditable and reduces inconsistent use between designers.
+Keep a human review point after each consequential generation step. Periodically audit the workflow to remove automations that no longer save time or introduce too much correction work.
+
+For team use, document approved tools, permitted input, prompt patterns, review responsibility, and retention rules. A pilot with an internal ambassador can establish realistic boundaries before broader adoption. This makes the process auditable and reduces inconsistent use between designers.
 
 ## Verify Generated Components
 
-Generated layouts are not automatically accessible, responsive, or connected to the production design system. Rebuild or revise them with real components, semantic content, state coverage, and token references.
+Generated layouts, including Figma Make prototypes or output from external generation tools, are not automatically accessible, responsive, or connected to the production design system. Rebuild or revise them with real components, semantic content, state coverage, and token references.
 
 ## Development Note
 

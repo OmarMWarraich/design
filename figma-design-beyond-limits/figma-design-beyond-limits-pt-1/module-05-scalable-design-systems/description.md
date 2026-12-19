@@ -18,4 +18,4 @@ Plan and maintain a design system around supported platforms, team size, reusabl
 
 - [Scale a design system](tutorial.md)
 
-Lesson titles and order were verified from public course metadata. Authenticated reading bodies and the overview transcript were unavailable, so the notes include additional governance guidance. The module assignment is excluded.
+Browser MCP was used to review the overview transcript and all six rendered readings. The notes are original syntheses with additional governance guidance. The module assignment is excluded.

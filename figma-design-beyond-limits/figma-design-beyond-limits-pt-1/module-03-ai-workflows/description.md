@@ -17,4 +17,4 @@ Apply AI features to repetitive design work while keeping intent, quality, priva
 
 - [Use AI as a reviewed design aid](tutorial.md)
 
-Lesson titles and order were verified from public course metadata. Authenticated reading bodies and the overview transcript were unavailable, so the notes synthesize published goals and additional responsible-AI guidance. The module assignment is excluded.
+Browser MCP was used to review the overview transcript and all five rendered readings. The notes are original syntheses with additional responsible-AI guidance. The module assignment is excluded.

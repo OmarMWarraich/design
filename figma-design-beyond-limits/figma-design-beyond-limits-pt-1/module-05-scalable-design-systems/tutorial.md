@@ -38,9 +38,13 @@ For each component, explain:
 
 Adjust examples to team size. A small team may need a concise decision log, while multiple product groups need ownership, contribution, release, and support processes.
 
+Give documentation a clear audience. Designers, engineers, content specialists, and product reviewers may need different entry points, but the component contract should remain consistent. Use helper-component naming conventions when they improve search and distinguish reusable system pieces from a product-specific assembly.
+
 ## Govern Change
 
-Define how requests enter the system, who approves breaking changes, how releases are communicated, and how consumers migrate. Track actual usage as well as published components.
+Define how requests enter the system, who approves breaking changes, how branches are tested, how releases are communicated, and how consumers migrate. Track actual usage, not just published components, and use available library analytics or feedback channels to decide which work has value.
+
+Deprecate components deliberately. Mark the replacement, support period, migration owner, and removal condition. Modular updates and isolated branches reduce the risk of a small repair replacing unrelated approved behavior.
 
 ## Development Note
 

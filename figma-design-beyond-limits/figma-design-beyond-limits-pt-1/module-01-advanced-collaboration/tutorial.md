@@ -34,6 +34,8 @@ For each comment:
 
 Keep long-lived rationale in the file or linked project documentation. Do not make comments the only record of a structural decision.
 
+Use the lightest channel that preserves context. Place frame-specific feedback next to the design, link the corresponding work ticket, and add a short recorded walkthrough when a sequence or branch decision is difficult to explain in comments. Standardize page types, annotations, and component-state cards so reviewers do not need to relearn the file.
+
 ## Discover Technical Constraints Early
 
 Invite engineering into a narrow, practical design review before final polish. Check data shape, content limits, loading and error behavior, browser or platform limits, animation cost, and the production component system.
@@ -44,7 +46,7 @@ Treat a missing technical answer as an open dependency rather than filling it wi
 
 Compare versions around intent, not only pixels. Ask whether hierarchy, interaction, accessibility, responsive behavior, and content remain correct after a change.
 
-Use branches or explicit checkpoints for risky experiments. Merge only reviewed changes, and record any component or token impact that affects other files.
+Use branches or explicit checkpoints for risky experiments. Give stable handoff versions predictable names, restrict edit access according to the workflow, and record the component or token impact before merging. External sharing should expose the minimum file and permission needed for the review.
 
 ## Development Note
 

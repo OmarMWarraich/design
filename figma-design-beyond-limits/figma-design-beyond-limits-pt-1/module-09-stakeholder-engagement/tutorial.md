@@ -21,9 +21,11 @@ During the review, show:
 
 Time-box open exploration after the required decision.
 
+Prepare the file for the audience: add a simple guide, remove unrelated explorations, and verify that the intended starting flow opens correctly. Use a timed agenda and clarification script so participation does not drift into unrelated concerns. Send a concise decision and action summary after the meeting, ideally within 24 hours.
+
 ## Use the Prototype as a Test Instrument
 
-A prototype can collect live reactions, but only if the flow is coherent and the task is realistic. Start at a meaningful state and include enough surrounding context to avoid confusing reviewers.
+A prototype can collect live reactions, but only if the flow is coherent and the task is realistic. Start at a meaningful state and include enough surrounding context to avoid confusing reviewers. Match fidelity to the audience and use progressively richer prototypes when they help answer the next question; stakeholder preference is not a substitute for evidence from real users.
 
 Capture observations separately from proposed solutions. One request may reveal a real problem while proposing a weak fix.
 
@@ -37,11 +39,13 @@ Classify each item:
 - usability concern requiring evidence;
 - preference or optional enhancement.
 
-Record the owner, evidence, impacted behavior, priority, and follow-up date. A small implementation change may still be a large scope decision when it affects the system.
+Record the owner, evidence, impacted behavior, priority, and follow-up date. Preserve versions before major revisions and state the trade-off when feedback changes scope or delivery expectations. A small implementation change may still be a large scope decision when it affects the system.
 
 ## Tailor the Story Without Changing the Truth
 
-Product leaders need user and business impact. Developers need state, data, and constraint details. Accessibility and content specialists need semantic and inclusive-use implications. Use the same underlying rationale, but lead with the consequences relevant to each group.
+Product leaders need user and business impact. Developers need state, data, and constraint details. Accessibility and content specialists need semantic and inclusive-use implications. Use the same underlying rationale, evidence, and design decision record, but lead with the consequences relevant to each group.
+
+Define who has decision authority for each topic. When feedback conflicts, synthesize the positions around the product goal, document the final rationale, and follow up directly with stakeholders whose concerns were not adopted.
 
 ## Development Note
 

@@ -4,7 +4,7 @@
 
 - Course: [Design Beyond Limits with Figma](https://www.coursera.org/learn/packt-design-beyond-limits-with-figma/home/module/1)
 - Instructor: Packt - Course Instructors
-- Scope: nine modules covering collaboration, plugins, AI-assisted design, designer-developer alignment, design systems, tokens, accessibility, handoff, and stakeholder engagement.
+- Scope: nine modules and 62 lessons covering collaboration, plugins, AI-assisted design, designer-developer alignment, design systems, tokens, accessibility, handoff, and stakeholder engagement.
 
 ## Learning Goal
 
@@ -12,7 +12,7 @@ Create a scalable, reviewable Figma workflow that supports cross-functional team
 
 ## Coverage
 
-Assignments are excluded. Lesson titles and order were verified from Coursera's rendered course data. The authenticated reading bodies were not available through the public page, so the tutorials synthesize the published module goals, lesson titles, and additional production-oriented guidance. Validate detailed examples in the enrolled course before treating them as source-specific demonstrations.
+Assignments are excluded. Browser MCP was used to review all nine available video transcripts and 53 rendered readings in course order. Tutorials synthesize the demonstrations and readings in original language and add production-oriented development guidance.
 
 ## Modules
 

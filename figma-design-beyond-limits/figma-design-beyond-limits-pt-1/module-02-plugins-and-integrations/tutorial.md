@@ -17,17 +17,22 @@ Test representative files, including large pages and unusual component names. Co
 
 Review:
 
+- audience size and task frequency;
 - publisher and update history;
+- company backing and support model;
 - requested permissions and data destinations;
 - behavior with confidential or regulated project content;
 - supported Figma features and plan requirements;
+- alternatives and the cost of replacing the plugin;
 - export or migration path if the plugin is removed;
 - accessibility and localization quality;
 - team license and cost.
 
-For accessibility checks, use results to investigate potential issues. Automated color or label checks cannot replace keyboard, screen-reader, zoom, and user testing.
+For an accessibility tool such as Stark, use contrast, vision-simulation, typography, and target-size results to investigate issues rather than as automatic proof of accessibility. Automated checks cannot replace keyboard, screen-reader, zoom, and user testing.
 
-For brand-asset tools, verify that an imported logo or image has an approved source and license. Asset availability is not permission to redistribute it.
+For a brand-asset tool such as Brandfetch, verify that an imported logo or image has an approved source and license. Asset availability is not permission to redistribute it.
+
+Common productivity categories include token synchronization, CSS or JSON export, realistic-content insertion, image automation, charts, documentation, and design-to-code assistance. Select a category only after defining the manual failure it should remove.
 
 ## Integrate Deliberately
 
@@ -38,6 +43,8 @@ Document the owner, trigger, failure behavior, and recovery procedure. If anothe
 ## Build a Small Governance Rule
 
 Keep an approved-plugin list with version or review date, permitted data types, supported use cases, and an owner. Reassess plugins after permission, pricing, or security changes.
+
+Connect Figma with issue trackers, project tools, Git platforms, or site builders only when the integration has a clear source of truth. Prefer a supported integration over a custom plugin unless the marketplace cannot meet a measurable workflow need; a custom plugin becomes another product the team must maintain.
 
 ## Development Note
 

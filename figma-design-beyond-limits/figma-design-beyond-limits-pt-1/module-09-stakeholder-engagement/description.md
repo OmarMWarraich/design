@@ -18,4 +18,4 @@ Structure stakeholder reviews, use prototypes to gather actionable feedback, and
 
 - [Run an effective design review](tutorial.md)
 
-Lesson titles and order were verified from public course metadata. Authenticated reading bodies and the overview transcript were unavailable, so the notes include additional facilitation guidance. The module assignment is excluded.
+Browser MCP was used to review the overview transcript and all six rendered readings. The notes are original syntheses with additional facilitation guidance. The module assignment is excluded.

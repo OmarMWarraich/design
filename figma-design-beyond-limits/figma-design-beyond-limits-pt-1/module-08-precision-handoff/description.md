@@ -18,4 +18,4 @@ Prepare precise assets, variables, prototype behavior, realistic content, and qu
 
 - [Prepare a precise handoff](tutorial.md)
 
-Lesson titles and order were verified from public course metadata. Authenticated reading bodies and the overview transcript were unavailable, so the notes include additional export and QA guidance. The module assignment is excluded.
+Browser MCP was used to review the overview transcript and all six rendered readings. The notes are original syntheses with additional export and QA guidance. The module assignment is excluded.
